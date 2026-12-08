@@ -1,7 +1,7 @@
 ### Hi there, I'm Hasan Jamal 👋
 
 Senior Firmware Developer with 6+ years shipping RTOS-based (FreeRTOS) firmware for BLE Mesh, Wi-Fi, and LTE-connected IoT systems on ESP32 (ESP-IDF), Arduino, and Raspberry Pi.
-- 🔧 Currently leading firmware for a 50-node BLE Mesh street lighting network and its multi-radio (Wi-Fi/Ethernet/LTE) gateway @ **BLUELL AB**
+- 🔧 Currently leading firmware for a 20-node BLE Mesh street lighting network and its multi-radio (Wi-Fi/Ethernet/LTE) gateway @ **BLUELL AB**
 - 📡 Also building **PupLink**, a Raspberry Pi 4 pet monitoring system with WebRTC audio/video and live servo/motor control @ **EBMACS** (part-time)
 
 
